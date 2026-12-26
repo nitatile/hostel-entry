@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "HostelEntry18d1",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "owner_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
